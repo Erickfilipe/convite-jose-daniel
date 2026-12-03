@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Convite do 1º aninho do Jose Daniel: 23 de janeiro de 2027, Itaguaí, RJ."><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Missão 1 Ano do Jose Daniel</title><meta name="claude:viewport-fit-sides" content="cover"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;800;900&display=swap">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Convite do 1º aninho do José Daniel: 23 de janeiro de 2027, Itaguaí, RJ."><style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}</style></head><body><title>Missão 1 Ano do José Daniel</title><meta name="claude:viewport-fit-sides" content="cover"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;800;900&display=swap">
 <style id="css">
 /* Layout: páginas de gibi em tons de festa — azul bebê, cinza e branco da decoração, com toques de vermelho; contornos marinho suaves e silhueta de cidade. Tema único e claro, escolhido de propósito. */
 :root{
@@ -113,7 +113,7 @@ section{position:relative}
 .herois{border-block:var(--line);overflow:hidden;background:linear-gradient(180deg,#e8f4fe 0,#bfdef8 100%)}
 .herois .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding-bottom:30px}
 .herois .kicker{background:var(--red)}
-.card-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;max-width:470px}
+.card-tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;max-width:520px}
 .hint{margin-top:18px;font-weight:800;color:var(--blue-deep);display:flex;align-items:center;gap:10px}
 .hint i{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(215,38,47,.25);animation:pulse 1.6s infinite;font-style:normal}
 @keyframes pulse{50%{box-shadow:0 0 0 10px rgba(215,38,47,0)}}
@@ -145,6 +145,11 @@ section{position:relative}
 .panel h3{font-size:clamp(36px,4.6vw,52px)}
 .panel p{font-weight:700;font-size:17px}
 .panel .btn{align-self:flex-start;margin-top:8px}
+.panel.pool{grid-column:1/-1;flex-direction:row;align-items:center;gap:20px;background:#d4effa;background-image:radial-gradient(circle at 20% 120%,rgba(255,255,255,.7) 0 30%,transparent 31%),radial-gradient(circle at 60% 130%,rgba(255,255,255,.55) 0 32%,transparent 33%)}
+.pool-ico{flex:none;width:76px;height:76px}
+.panel.pool h3{font-size:clamp(30px,4vw,44px)}
+@media (max-width:560px){.panel.pool{flex-direction:column;align-items:flex-start}}
+.cute-note{width:100%;background:#d4effa;border:2px solid var(--navy);border-radius:12px;padding:8px 12px;font-weight:800;font-size:14px}
 @media (max-width:760px){.coords{grid-template-columns:1fr}}
 
 /* PRESENTES */
@@ -334,12 +339,12 @@ input.bad{border-color:var(--red);background:#ffe9ec}
 <div class="page" id="page">
   <header class="nav" id="nav">
     <div class="wrap">
-      <a class="logo" href="#topo"><b>1</b>JOSE DANIEL <span>· MISSÃO</span></a>
+      <a class="logo" href="#topo"><b>1</b>JOSÉ DANIEL <span>· MISSÃO</span></a>
       <nav class="nav-links">
         <a href="#missao">A missão</a>
         <a href="#herois">Os heróis</a>
         <a href="#quando">Quando &amp; onde</a>
-        <a href="#presentes">Presentes</a>
+        <a href="#presentes" id="navGifts" hidden>Presentes</a>
         <a class="btn" href="#rsvp">Confirmar <span class="arr">↗</span></a>
       </nav>
     </div>
@@ -352,10 +357,10 @@ input.bad{border-color:var(--red);background:#ffe9ec}
         <span class="burst eyebrow">Um pequeno herói. Uma grande celebração.</span>
         <div class="tagline"><span class="tag">DOOMSDAY</span> EDIÇÃO ANIVERSÁRIO</div>
         <h1>O universo tem um novo <em>herói.</em></h1>
-        <div class="name-row"><div class="name-big">JOSE DANIEL</div><div class="age-pill">1 ANO</div></div>
+        <div class="name-row"><div class="name-big">JOSÉ DANIEL</div><div class="age-pill">1 ANO</div></div>
         <p class="hero-lead">A missão mais especial está chegando. E a sua presença faz parte dessa aventura.</p>
-        <div class="hero-actions"><a class="btn" href="#rsvp">Aceitar a missão <span class="arr">↗</span></a><a class="btn white" href="#presentes">Ver presentes</a></div>
-        <div class="hero-meta"><span>23 de janeiro de 2027</span><span>13h00 · Itaguaí, RJ</span></div>
+        <div class="hero-actions"><a class="btn" href="#rsvp">Aceitar a missão <span class="arr">↗</span></a></div>
+        <div class="hero-meta"><span>23 de janeiro de 2027</span><span>13h00 · Itaguaí, RJ</span><span>Tem piscina: leve traje de banho</span></div>
       </div>
       <div class="shield-stage" aria-hidden="true">
         <svg class="ring" viewBox="0 0 400 400"><defs><path id="ringPath" d="M200,200 m-178,0 a178,178 0 1,1 356,0 a178,178 0 1,1 -356,0"></path></defs><text><textPath href="#ringPath">PRIMEIRO ANO ★ PODER INFINITO ★ MISSÃO 001 ★ INICIANDO UMA NOVA ERA ★</textPath></text></svg>
@@ -368,8 +373,8 @@ input.bad{border-color:var(--red);background:#ffe9ec}
   </section>
 
   <div class="marquee" aria-hidden="true"><div class="marquee-track">
-    <span>JOSE DANIEL 1 ANO</span><i>★</i><span>MISSÃO 23.01.2027</span><i>★</i><span>ITAGUAÍ · RJ</span><i>★</i><span>HERÓIS REUNIDOS</span><i>★</i><span>PODER INFINITO</span><i>★</i>
-    <span>JOSE DANIEL 1 ANO</span><i>★</i><span>MISSÃO 23.01.2027</span><i>★</i><span>ITAGUAÍ · RJ</span><i>★</i><span>HERÓIS REUNIDOS</span><i>★</i><span>PODER INFINITO</span><i>★</i>
+    <span>JOSÉ DANIEL 1 ANO</span><i>★</i><span>MISSÃO 23.01.2027</span><i>★</i><span>ITAGUAÍ · RJ</span><i>★</i><span>HERÓIS REUNIDOS</span><i>★</i><span>PODER INFINITO</span><i>★</i>
+    <span>JOSÉ DANIEL 1 ANO</span><i>★</i><span>MISSÃO 23.01.2027</span><i>★</i><span>ITAGUAÍ · RJ</span><i>★</i><span>HERÓIS REUNIDOS</span><i>★</i><span>PODER INFINITO</span><i>★</i>
   </div></div>
 
   <section class="sec dots" id="missao">
@@ -403,7 +408,7 @@ input.bad{border-color:var(--red);background:#ffe9ec}
         <div class="sec-head">
           <span class="kicker eyebrow">Capítulo 02 · Os guardiões</span>
           <h2>Os heróis estão de olho em você.</h2>
-          <p>Cada herói baby tem uma missão na festa do Jose Daniel. Escolha um herói para ver o card dele. Mexa o mouse ou passe o dedo na tela: ele não tira os olhos de você.</p>
+          <p>Cada herói baby tem uma missão na festa do José Daniel. Escolha um herói para ver o card dele. Mexa o mouse ou passe o dedo na tela: ele não tira os olhos de você.</p>
         </div>
         <div class="card-tabs" id="cardTabs" aria-label="Escolha o card do herói"></div>
         <p class="hint"><i></i><span id="hintText">Card interativo: segue o cursor e o toque</span></p>
@@ -443,17 +448,25 @@ input.bad{border-color:var(--red);background:#ffe9ec}
           <p>Rua Jequié, LT 4, Qd 11 · Amendoeira, Itaguaí · CEP 23.821-830</p>
           <a class="btn blue" id="mapLink" target="_blank" rel="noopener">Abrir no mapa <span class="arr">↗</span></a>
         </div>
+        <div class="panel pool">
+          <svg class="pool-ico" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="37" fill="#ffffff" stroke="#1d2f55" stroke-width="4"/><path d="M14 50 q6 -6 12 0 t12 0 t12 0 t12 0 M14 60 q6 -6 12 0 t12 0 t12 0 t12 0" fill="none" stroke="#3d7fc9" stroke-width="4" stroke-linecap="round"/><path d="M30 44 V22 a6 6 0 0 1 12 0 M46 44 V22 a6 6 0 0 1 12 0 M30 30 H46 M30 38 H46" fill="none" stroke="#1d2f55" stroke-width="3.5" stroke-linecap="round"/></svg>
+          <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+            <span class="label eyebrow" style="color:var(--blue-deep)">Não esqueça</span>
+            <h3>Traga traje de banho!</h3>
+            <p>O salão tem piscina. Leve seu traje de banho para aproveitar a festa.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="sec gifts-sec" id="presentes">
+  <section class="sec gifts-sec" id="presentes" hidden>
     <div class="wrap">
       <div class="gift-top">
         <div class="sec-head">
           <span class="kicker eyebrow">Capítulo 04 · Arsenal do herói</span>
-          <h2>Lista de <span class="r">presentes</span></h2>
-          <p>Sugestões da família para o Jose Daniel. A lista é atualizada pela organização: quando um presente for reservado, ele aparece marcado aqui.</p>
+          <h2>Sugestões de <span class="r">presentes</span></h2>
+          <p>Sugestões da família para o José Daniel. A lista é atualizada pela organização: quando um presente for reservado, ele aparece marcado aqui.</p>
         </div>
         <div style="display:flex;flex-direction:column;gap:6px">
           <span class="live"><i></i>Atualizada pela família</span>
@@ -497,7 +510,7 @@ input.bad{border-color:var(--red);background:#ffe9ec}
           <button class="add" type="button" id="famAdd">+ Adicionar familiar</button>
         </div>
         <div class="field">
-          <label for="fMsg">Um recadinho para o Jose Daniel (opcional)</label>
+          <label for="fMsg">Um recadinho para o José Daniel (opcional)</label>
           <textarea id="fMsg" placeholder="Escreva com carinho…"></textarea>
         </div>
         <p class="err" id="formErr" hidden></p>
@@ -512,7 +525,7 @@ input.bad{border-color:var(--red);background:#ffe9ec}
     <div class="wrap">
       <h2>O maior superpoder é estar junto.</h2>
       <p>Te esperamos nessa aventura.</p>
-      <p style="font-weight:600">Com carinho, família do Jose Daniel.</p>
+      <p style="font-weight:600">Com carinho, família do José Daniel.</p>
     </div>
   </footer>
 </div>
@@ -532,7 +545,7 @@ input.bad{border-color:var(--red);background:#ffe9ec}
         <span style="bottom:8%;left:-2%;animation-delay:1.1s"><svg viewBox="0 0 24 24"><path fill="currentColor" stroke="#0b1440" stroke-width="1.5" d="M12 1l2.8 7.6L23 9.3l-6.4 5 2.2 8L12 17.8 5.2 22.3l2.2-8L1 9.3l8.2-.7z"></path></svg></span>
       </div>
       <div class="hero-slot" id="heroSlot" aria-hidden="true"></div>
-      <span class="cute-pill">1 aninho do Jose Daniel</span>
+      <span class="cute-pill">1 aninho do José Daniel</span>
       <h2 id="cuteTitle">Missão aceita!</h2>
       <p class="hello" id="cuteHello"></p>
       <p class="msg" id="cuteMsg"></p>
@@ -540,8 +553,10 @@ input.bad{border-color:var(--red);background:#ffe9ec}
         <div><b>Sáb · 23 jan</b><span>2027 · às 13h00</span></div>
         <div><b>Salão FT.</b><span>Amendoeira, Itaguaí · RJ</span></div>
       </div>
+      <p class="cute-note" id="cuteNote">Não esqueça o traje de banho: o salão tem piscina!</p>
       <div class="cute-actions">
         <a class="btn" id="cuteWa" target="_blank" rel="noopener" hidden>Enviar confirmação no WhatsApp <span class="arr">↗</span></a>
+        <button class="btn" type="button" id="cuteGifts" hidden>Ver sugestões de presentes</button>
         <a class="btn blue" id="cuteMap" target="_blank" rel="noopener">Ver o local no mapa <span class="arr">↗</span></a>
         <button class="linkish" type="button" id="cuteClose">Voltar ao convite</button>
       </div>
@@ -571,13 +586,13 @@ input.bad{border-color:var(--red);background:#ffe9ec}
   </div>
 </div>
 </template>
-<script type="application/json" id="state">{"whatsapp":"","gifts":[{"id":"g1","name":"Brinquedos","note":"","status":"livre","by":""},{"id":"g2","name":"Roupinhas de 1 a 2 anos","note":"","status":"livre","by":""},{"id":"g3","name":"Sapatos tamanho 21","note":"","status":"livre","by":""}]}</script>
+<script type="application/json" id="state">{"whatsapp":"","gifts":[{"id":"g1","name":"Brinquedos","note":"","status":"livre","by":""},{"id":"g2","name":"Roupinhas de 1 a 2 anos","note":"","status":"livre","by":""},{"id":"g3","name":"Sapatos tamanho 21/22","note":"","status":"livre","by":""}]}</script>
 <script id="app">
 (function(){
   "use strict";
-  var HEAD_BITS = '<title>Missão 1 Ano do Jose Daniel</title><meta name="claude:viewport-fit-sides" content="cover"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;800;900&display=swap">';
+  var HEAD_BITS = '<title>Missão 1 Ano do José Daniel</title><meta name="claude:viewport-fit-sides" content="cover"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;800;900&display=swap">';
   var RESET = ':root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0;font:14px system-ui,sans-serif}img{max-width:100%}[hidden]{display:none!important}';
-  var KID = "Jose Daniel";
+  var KID = "José Daniel";
   var PARTY = new Date("2027-01-23T13:00:00-03:00");
   var PLACE = "Salão de festa FT., Rua Jequié, LT 4, Qd 11 - Amendoeira, Itaguaí - RJ, 23821-830";
   var NS = "http://www.w3.org/2000/svg";
@@ -737,6 +752,25 @@ input.bad{border-color:var(--red);background:#ffe9ec}
         '<path d="M74 92 L110 102 M166 92 L130 102" stroke="#0b1440" stroke-width="6" stroke-linecap="round"/>' + BLUSH +
         '<path d="M106 160 Q120 150 134 160" fill="none" stroke="#0b1440" stroke-width="4.5" stroke-linecap="round"/>';
     },
+    vision: function(u){
+      return CAPE("#facc15") +
+        body("#1f8f4e", '<path d="M84 200 L100 238 M156 200 L140 238" stroke="#facc15" stroke-width="5"/><path d="M120 192 L132 210 L120 228 L108 210 Z" fill="#facc15" stroke="#0b1440" stroke-width="3" stroke-linejoin="round"/>') +
+        arms("#1f8f4e", "#c8324a") + head("#c8324a") +
+        '<path d="M120 46 L138 74 L120 100 L102 74 Z" fill="none" stroke="#f5c33b" stroke-width="4" stroke-linejoin="round"/>' +
+        '<path d="M70 92 C 82 78, 98 74, 110 82 M170 92 C 158 78, 142 74, 130 82 M64 132 L78 150 M176 132 L162 150" stroke="#f5c33b" stroke-width="3.5" fill="none" stroke-linecap="round"/>' +
+        '<path class="acc-pulse" d="M120 60 L128 72 L120 84 L112 72 Z" fill="#facc15" stroke="#0b1440" stroke-width="3" stroke-linejoin="round"/>' +
+        eyes(u, { pupil: "#3b82f6" }) + BLUSH + SMILE;
+    },
+    hawkeye: function(u){
+      return '<g stroke="#0b1440" stroke-width="4" stroke-linecap="round"><path d="M150 196 L176 128 M160 200 L190 136 M170 204 L202 146"/></g>' +
+        '<g fill="#6d28d9" stroke="#0b1440" stroke-width="2.5" stroke-linejoin="round"><path d="M176 128 l-7 -10 l13 1 Z M190 136 l-5 -11 l12 3 Z M202 146 l-3 -11 l11 5 Z"/></g>' +
+        '<rect x="146" y="176" width="18" height="44" rx="6" transform="rotate(20 155 198)" fill="#5b3a1e" stroke="#0b1440" stroke-width="3"/>' +
+        body("#1f1b2e", '<path d="M96 186 L120 250 M144 186 L120 250" stroke="#6d28d9" stroke-width="8"/><circle cx="120" cy="214" r="9" fill="#a78bfa" stroke="#0b1440" stroke-width="3"/><circle cx="120" cy="214" r="3.5" fill="#0b1440"/>') +
+        arms("#6d28d9", "#1f1b2e") + head(SKIN) +
+        '<path d="M46 104 C 46 54, 84 34, 120 34 C 158 34, 194 56, 194 104 C 184 84, 170 76, 154 72 L 146 82 L 136 70 C 120 74, 100 72, 86 78 C 70 82, 56 92, 46 104 Z" fill="#a0662f" ' + NV + '/>' +
+        eyes(u, { pupil: "#6d28d9" }) + BLUSH + SMILE +
+        '<path d="M32 184 Q 6 222 32 260" fill="none" stroke="#0b1440" stroke-width="10" stroke-linecap="round"/><path d="M32 184 Q 6 222 32 260" fill="none" stroke="#6d28d9" stroke-width="6" stroke-linecap="round"/><path d="M32 184 V260" stroke="#e5e7eb" stroke-width="2"/>';
+    },
     antman: function(u){
       return body("#d7262f", '<path d="M104 184 L 98 252 M136 184 L 142 252" stroke="#111827" stroke-width="8"/><rect x="86" y="230" width="68" height="7" fill="#c9d2ea"/>') +
         arms("#111827", "#111827") +
@@ -763,9 +797,12 @@ input.bad{border-color:var(--red);background:#ffe9ec}
     wolverine:{ name: "Wolverine",        line: "As garras estão prontas para cortar o bolo.",       t: { c1: "#ffcc00", c2: "#e6a800", c3: "#fff07a", acc: "#1d4ed8", acc2: "#0b1440", tint: "#fff6c7", glow: "rgba(255,255,255,.6)" }, conf: ["#ffcc00", "#1d4ed8", "#ffffff", "#dc2626"] },
     thor:     { name: "Thor",             line: "O Mjolnir já está guardando sua cadeira.",          t: { c1: "#1e3a8a", c2: "#172554", c3: "#60a5fa", acc: "#dc2626", acc2: "#172554", tint: "#e0ecff", glow: "rgba(147,197,253,.8)" }, conf: ["#93c5fd", "#ffffff", "#dc2626", "#f2c14e", "#1e3a8a"] },
     hulk:     { name: "Hulk",             line: "Hulk feliz! Hulk esperar você!",                    t: { c1: "#4caf3e", c2: "#2f7d27", c3: "#8ee07a", acc: "#2f7d27", acc2: "#5b21b6", tint: "#e6f8df", glow: "rgba(142,224,122,.7)" }, conf: ["#4caf3e", "#7c3aed", "#ffffff", "#2f7d27"] },
+    vision:   { name: "Visão",            line: "A joia na testa já brilhou: vai ter festa!",        t: { c1: "#1f8f4e", c2: "#14683a", c3: "#facc15", acc: "#c8324a", acc2: "#14683a", tint: "#fff4c2", glow: "rgba(250,204,21,.7)" }, conf: ["#c8324a", "#1f8f4e", "#facc15", "#ffffff"] },
+    hawkeye:  { name: "Gavião Arqueiro",  line: "A flecha já acertou o alvo: você!",                 t: { c1: "#6d28d9", c2: "#4c1d95", c3: "#a78bfa", acc: "#6d28d9", acc2: "#1f1b2e", tint: "#efe7ff", glow: "rgba(167,139,250,.7)" }, conf: ["#6d28d9", "#a78bfa", "#1f1b2e", "#ffffff"] },
     antman:   { name: "Homem-Formiga",    line: "Pequeno no tamanho, gigante na alegria.",           t: { c1: "#d7262f", c2: "#991b1b", c3: "#ff6b6b", acc: "#d7262f", acc2: "#111827", tint: "#ffe1e1", glow: "rgba(255,255,255,.6)" }, conf: ["#d7262f", "#111827", "#c9d2ea", "#ffffff"] }
   };
   var ORDER = ["iron", "cap", "doom", "strange", "spider", "panther", "wolverine", "thor", "hulk", "antman"];
+  var CARD_ORDER = ORDER.concat(["vision", "hawkeye"]);
   var DOOM_ART = '<circle cx="160" cy="165" r="150" fill="url(#halo)"/>' +
     '<path d="M30 340 C 40 282, 96 258, 160 256 C 224 258, 280 282, 290 340 Z" fill="url(#hoodG)" stroke="#0b1440" stroke-width="4"/>' +
     '<path d="M98 282 C 124 268, 196 268, 222 282 L 206 316 C 186 304, 134 304, 114 316 Z" fill="url(#metal)" stroke="#0b1440" stroke-width="4"/>' +
@@ -795,7 +832,9 @@ input.bad{border-color:var(--red);background:#ffe9ec}
     wolverine: ["Cortar o bolo", "Sorvete de flocos", "Cortador de unha"],
     thor:      ["Trazer raios de alegria", "Pão de queijo", "Chuva no passeio"],
     hulk:      ["Dar abraços gigantes", "Mamadeira morninha", "Sapato apertado"],
-    antman:    ["Achar a última jujuba", "Pote de açúcar", "Inseticida"]
+    antman:    ["Achar a última jujuba", "Pote de açúcar", "Inseticida"],
+    vision:    ["Guardar a joia do bolo", "Pudim de leite", "Bexiga estourando"],
+    hawkeye:   ["Mirar no último docinho", "Pipoca salgada", "Vento que desvia a flecha"]
   };
 
   /* ---------- olhos que seguem ---------- */
@@ -966,11 +1005,21 @@ input.bad{border-color:var(--red);background:#ffe9ec}
   function showAgain(){
     var info = null; try { info = JSON.parse(localStorage.getItem("jose-rsvp") || "null"); } catch (_) {}
     if (!info || !info.name) return;
+    if (info.going) unlockGifts();
     $("#again").hidden = false;
     $("#againText").textContent = info.going ? "Você já confirmou como " + info.name + "." : "Você avisou que não vai, " + info.name.split(" ")[0] + ".";
     $("#againBtn").onclick = function(){ showCard(info, false); };
   }
   showAgain();
+
+  /* sugestões de presentes aparecem só depois que a pessoa confirma presença */
+  function unlockGifts(){ $("#presentes").hidden = false; $("#navGifts").hidden = false; }
+  $("#cuteGifts").addEventListener("click", function(){
+    $("#celebrate").hidden = true; document.documentElement.style.overflow = ""; stopConfetti();
+    unlockGifts();
+    var top = $("#presentes").getBoundingClientRect().top + scrollY - 70;
+    window.scrollTo({ top: top, behavior: "smooth" });
+  });
 
   /* ---------- cartão final ---------- */
   var POWER = '<svg viewBox="0 0 420 330"><defs>' +
@@ -1023,7 +1072,8 @@ input.bad{border-color:var(--red);background:#ffe9ec}
     $("#cuteMsg").textContent = info.going
       ? (n ? "Você e mais " + n + (n > 1 ? " heróis entraram" : " herói entraram") : "Você entrou") + " na equipe do " + KID + " junto com o mini " + H.name + ". " + H.line
       : "Obrigado por avisar com carinho. O " + KID + " vai mandar um abraço bem apertado.";
-    $("#cuteTicket").hidden = !info.going; $("#cuteMap").hidden = !info.going;
+    $("#cuteTicket").hidden = !info.going; $("#cuteMap").hidden = !info.going; $("#cuteGifts").hidden = !info.going; $("#cuteNote").hidden = !info.going;
+    if (info.going) unlockGifts();
     var wa = $("#cuteWa"), link = info.wa;
     if (link) { wa.href = link; wa.hidden = false; wa.firstChild.textContent = info.sent ? "Reenviar no WhatsApp " : "Enviar no WhatsApp da família "; } else wa.hidden = true;
     var c = $("#celebrate"); c.hidden = false; c.scrollTop = 0;
@@ -1570,7 +1620,7 @@ input.bad{border-color:var(--red);background:#ffe9ec}
     ["c1", "c2", "acc", "acc2", "tint"].forEach(function(k){ c.style.setProperty("--" + k, t[k]); });
     c.dataset.hero = id;
     $("#cardName").textContent = H.name;
-    $("#cardNo").textContent = "Nº " + ("00" + (ORDER.indexOf(id) + 1)).slice(-3);
+    $("#cardNo").textContent = "Nº " + ("00" + (CARD_ORDER.indexOf(id) + 1)).slice(-3);
     $("#cardArt").innerHTML = id === "doom" ? '<svg viewBox="0 -24 320 364">' + DOOM_ART + '</svg>' : babySVG(id);
     $("#cardArt").setAttribute("aria-label", "Mini " + H.name);
     $("#cardMission").textContent = f[0]; $("#cardWeak").textContent = f[1]; $("#cardEnemy").textContent = f[2];
@@ -1578,13 +1628,13 @@ input.bad{border-color:var(--red);background:#ffe9ec}
     if (pop && Element.prototype.animate) $("#cardArt svg").animate([{ transform: "scale(.6) rotate(-8deg)", opacity: 0 }, { transform: "scale(1.06) rotate(2deg)", opacity: 1, offset: .7 }, { transform: "scale(1) rotate(0)", opacity: 1 }], { duration: 480, easing: "cubic-bezier(.2,.9,.3,1.2)" });
     if (target && !raf) raf = requestAnimationFrame(applyLook);
   }
-  ORDER.forEach(function(id){
+  CARD_ORDER.forEach(function(id){
     var b = el("button", "hero-btn"); b.type = "button"; b.dataset.hero = id;
     b.innerHTML = babySVG(id); b.appendChild(el("span", null, HEROES[id].name));
     b.addEventListener("click", function(){ showHeroCard(id, true); });
     $("#cardTabs").appendChild(b);
   });
-  function stepCard(d){ var i = ORDER.indexOf($("#heroCard").dataset.hero || "iron"); showHeroCard(ORDER[(i + d + ORDER.length) % ORDER.length], true); }
+  function stepCard(d){ var i = CARD_ORDER.indexOf($("#heroCard").dataset.hero || "iron"); showHeroCard(CARD_ORDER[(i + d + CARD_ORDER.length) % CARD_ORDER.length], true); }
   $("#cardPrev").addEventListener("click", function(){ stepCard(-1); });
   $("#cardNext").addEventListener("click", function(){ stepCard(1); });
   showHeroCard("iron", false);
